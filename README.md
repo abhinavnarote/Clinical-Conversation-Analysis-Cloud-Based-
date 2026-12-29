@@ -1,6 +1,9 @@
 # Cloud-Based Healthcare Clinical Conversation Analysis
 
 ## Description
+
+
+gfdyhdfghjfgjfgj
 A scalable, HIPAA-compliant cloud infrastructure built to process and analyze clinical conversations. This project utilizes Docker containerization and AWS EC2 to provide an end-to-end pipeline for transcription and AI-driven clinical insights.
 
 ## Core Architecture
